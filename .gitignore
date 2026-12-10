@@ -1,0 +1,20 @@
+
+# Python virtual environment
+backend/venv/
+venv/
+
+# Node dependencies
+frontend/node_modules/
+node_modules/
+
+# Secret API keys
+backend/.env
+.env
+
+# ChromaDB database
+backend/notes_db/
+notes_db/
+
+# Python cache
+__pycache__/
+*.pyc
