@@ -1419,3 +1419,352 @@ h1 {
 .composer-area {
     flex-shrink: 0;
 }
+
+/* ASK MY NOTES — AMBIENT GLASS THEME */
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(25, 100, 210, 0.20), transparent 45%),
+    radial-gradient(ellipse at 85% 85%, rgba(35, 75, 180, 0.16), transparent 45%),
+    #050B18 !important;
+  color: #E5EEFF;
+}
+
+#root {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.sidebar {
+  background: rgba(8, 20, 40, 0.62) !important;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-right: 1px solid rgba(130, 180, 255, 0.12);
+}
+
+.main-panel {
+  background: transparent !important;
+}
+
+.topbar {
+  background: rgba(8, 20, 40, 0.58);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid rgba(130, 180, 255, 0.12);
+}
+
+.composer-area .ask-box {
+  background: rgba(15, 32, 57, 0.68);
+  border: 1px solid rgba(120, 175, 255, 0.22);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  border-radius: 18px;
+}
+
+
+/* ===== NAVY BLUE AMBIENT GLASS REDESIGN ===== */
+
+:root {
+  color-scheme: dark;
+  background: #050B18;
+  color: #E6F1FF;
+}
+
+html, body, #root {
+  min-height: 100%;
+  background: #050B18 !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 12% 15%, rgba(20, 105, 220, .30), transparent 42%),
+    radial-gradient(ellipse at 85% 75%, rgba(35, 85, 210, .24), transparent 45%),
+    radial-gradient(ellipse at 50% 50%, rgba(10, 65, 130, .12), transparent 65%),
+    #050B18 !important;
+  color: #E6F1FF !important;
+}
+
+.workspace {
+  position: relative;
+  isolation: isolate;
+  background: transparent !important;
+  color: #E6F1FF !important;
+}
+
+.workspace::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(30, 125, 255, .13), transparent 35%),
+    radial-gradient(circle at 75% 80%, rgba(25, 90, 220, .14), transparent 38%);
+}
+
+/* GLASS SIDEBAR */
+.sidebar {
+  background: rgba(8, 22, 44, .52) !important;
+  backdrop-filter: blur(30px) saturate(150%);
+  -webkit-backdrop-filter: blur(30px) saturate(150%);
+  border-right: 1px solid rgba(130, 185, 255, .16) !important;
+  box-shadow: 12px 0 50px rgba(0, 30, 80, .12);
+}
+
+.sidebar-link {
+  color: #A7BAD3 !important;
+  border: 1px solid transparent;
+  transition: .2s ease;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  color: #EAF4FF !important;
+  background: rgba(55, 125, 220, .17) !important;
+  border-color: rgba(115, 175, 255, .22) !important;
+}
+
+.section-label,
+.sidebar-bottom span {
+  color: #819BB9 !important;
+}
+
+.sidebar-bottom {
+  border-color: rgba(130, 185, 255, .14) !important;
+}
+
+/* GLASS NAVBAR */
+.topbar {
+  background: rgba(9, 24, 47, .52) !important;
+  backdrop-filter: blur(28px) saturate(150%);
+  -webkit-backdrop-filter: blur(28px) saturate(150%);
+  border: 1px solid rgba(130, 185, 255, .14) !important;
+  border-radius: 18px;
+  padding: 18px 24px !important;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 35px rgba(0, 35, 90, .12);
+}
+
+.topbar h3,
+.topbar-label {
+  color: #E5F1FF !important;
+}
+
+/* CHAT SURFACE */
+.chat-area {
+  background: transparent !important;
+  scrollbar-color: rgba(95, 155, 230, .45) transparent;
+}
+
+.messages .message-content {
+  background: rgba(17, 39, 68, .58) !important;
+  border: 1px solid rgba(125, 180, 245, .18) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: #E1EDFC !important;
+  box-shadow: 0 8px 28px rgba(0, 20, 55, .16);
+}
+
+.messages .msg.user .message-content {
+  background: rgba(35, 91, 160, .34) !important;
+  border-color: rgba(110, 175, 255, .25) !important;
+}
+
+.messages .message-content small {
+  color: #91B9E8 !important;
+}
+
+/* GLASS COMPOSER */
+.composer-area .ask-box {
+  background: rgba(12, 31, 57, .70) !important;
+  border: 1px solid rgba(125, 185, 255, .27) !important;
+  border-radius: 20px !important;
+  backdrop-filter: blur(30px) saturate(160%);
+  -webkit-backdrop-filter: blur(30px) saturate(160%);
+  box-shadow: 0 12px 45px rgba(0, 35, 90, .28),
+              inset 0 1px rgba(255, 255, 255, .045);
+}
+
+.ask-box input {
+  color: #EAF4FF !important;
+}
+
+.ask-box input::placeholder {
+  color: #829BB9 !important;
+}
+
+/* BLUE BUTTONS */
+button,
+.upload {
+  transition: .2s ease;
+}
+
+.composer-area .upload,
+.upload {
+  color: #C5DFFF !important;
+  background: rgba(45, 105, 180, .20) !important;
+  border: 1px solid rgba(120, 180, 255, .23) !important;
+}
+
+.composer-area .ask-box > button,
+.ask-box button {
+  color: #FFFFFF !important;
+  background: linear-gradient(135deg, #347ED5, #2056A5) !important;
+  border: 1px solid rgba(150, 200, 255, .30) !important;
+  box-shadow: 0 4px 18px rgba(35, 110, 220, .25);
+}
+
+.ask-box button:hover,
+.upload:hover {
+  filter: brightness(1.15);
+}
+
+/* SUBTLE BLUE MODE SWITCH */
+.mode-switch {
+  background: rgba(20, 48, 82, .55) !important;
+  border-color: rgba(125, 180, 245, .22) !important;
+  color: #C8DFFF !important;
+}
+
+/* SCROLLBAR */
+.chat-area::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-area::-webkit-scrollbar-thumb {
+  background: rgba(100, 160, 230, .4);
+  border-radius: 10px;
+}
+
+.composer-note {
+  color: #718BAA !important;
+}
+
+
+/* FINAL BLUE GLASS POLISH */
+
+body {
+  background:
+    radial-gradient(ellipse at 5% 10%, rgba(20, 110, 255, .34), transparent 48%),
+    radial-gradient(ellipse at 90% 90%, rgba(25, 95, 235, .30), transparent 48%),
+    #050B18 !important;
+}
+
+/* Brand icon */
+.brand-icon,
+.profile-icon {
+  background: linear-gradient(135deg, #398FEA, #174B91) !important;
+  box-shadow: 0 0 25px rgba(45, 135, 255, .30);
+}
+
+/* Agent mode */
+.mode-switch.enabled {
+  background: rgba(35, 105, 190, .20) !important;
+  border-color: rgba(110, 180, 255, .30) !important;
+}
+
+.mode-switch.enabled .switch-track {
+  background: #347FD2 !important;
+}
+
+/* Voice button */
+.talk {
+  background: linear-gradient(135deg, #398FEA, #2056A5) !important;
+  border: 1px solid rgba(150, 200, 255, .30) !important;
+  box-shadow: 0 5px 25px rgba(35, 115, 230, .28);
+}
+
+.talk:hover {
+  box-shadow: 0 5px 30px rgba(45, 135, 255, .42);
+}
+
+.talk.on {
+  background: linear-gradient(135deg, #2867B5, #17447F) !important;
+}
+
+/* Remove remaining purple active accents */
+.new-chat,
+.sidebar-link.active,
+.mode-switch {
+  border-color: rgba(120, 180, 255, .22) !important;
+}
+
+
+/* TRUE TRANSPARENT FROSTED GLASS */
+
+.sidebar {
+  background: rgba(12, 30, 58, 0.28) !important;
+  backdrop-filter: blur(32px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(32px) saturate(160%) !important;
+  border-right: 1px solid rgba(160, 205, 255, 0.18) !important;
+}
+
+.topbar {
+  background: rgba(15, 38, 72, 0.24) !important;
+  backdrop-filter: blur(32px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(32px) saturate(160%) !important;
+  border: 1px solid rgba(160, 205, 255, 0.20) !important;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.12),
+              inset 0 1px rgba(255,255,255,0.06);
+}
+
+.messages .message-content {
+  background: rgba(25, 55, 95, 0.30) !important;
+  backdrop-filter: blur(24px) saturate(150%) !important;
+  border: 1px solid rgba(160, 205, 255, 0.16) !important;
+}
+
+.messages .msg.user .message-content {
+  background: rgba(45, 105, 180, 0.25) !important;
+}
+
+.composer-area .ask-box {
+  background: rgba(20, 48, 82, 0.32) !important;
+  backdrop-filter: blur(32px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(32px) saturate(160%) !important;
+  border: 1px solid rgba(160, 205, 255, 0.24) !important;
+}
+
+
+/* FIX AMBIENT BACKGROUND LAYER */
+
+html, body, #root {
+  background: transparent !important;
+}
+
+body {
+  background-color: #050B18 !important;
+}
+
+.workspace {
+  background:
+    radial-gradient(ellipse at 12% 18%, rgba(25, 125, 255, .32), transparent 42%),
+    radial-gradient(ellipse at 85% 75%, rgba(30, 95, 240, .27), transparent 45%),
+    radial-gradient(ellipse at 50% 50%, rgba(15, 75, 145, .16), transparent 65%),
+    #050B18 !important;
+  background-attachment: fixed !important;
+}
+
+/* GLASS MUST LET THE BACKGROUND SHOW THROUGH */
+
+.sidebar {
+  background: rgba(10, 25, 48, .22) !important;
+  backdrop-filter: blur(25px) saturate(150%) !important;
+}
+
+.topbar {
+  background: rgba(15, 35, 65, .18) !important;
+  backdrop-filter: blur(25px) saturate(150%) !important;
+}
+
+.messages .message-content {
+  background: rgba(25, 55, 95, .20) !important;
+  backdrop-filter: blur(20px) saturate(150%) !important;
+}
+
+.composer-area .ask-box {
+  background: rgba(20, 45, 78, .22) !important;
+  backdrop-filter: blur(28px) saturate(160%) !important;
+}
+
