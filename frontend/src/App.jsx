@@ -263,7 +263,7 @@ function App() {
             <span>Agent Mode</span>
             <span className="mode-status">{agentMode ? "ON" : "OFF"}</span>
           </label>
-          <Voice />
+          <Voice onResponse={(text) => addMessage({ role: "bot", text })} />
         </header>
 
         <section className="chat-area">
@@ -383,4 +383,5 @@ function App() {
 }
 
 export default App;
+
 
