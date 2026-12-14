@@ -82,3 +82,20 @@ def upload(file: UploadFile):
     count = add_pdf(path)
 
     return {"message": f"Added {name} ({count} pieces). Ask me!"}
+
+# ---------- DAY 4: the agent door ----------
+
+from agent_langchain import ask_agent
+
+
+@app.post("/agent")
+def agent(q: Question):
+    answer, steps = ask_agent(q.question)
+    return {"answer": answer, "steps": steps}
+
+
+# ---------- DAY 4: the live voice door ----------
+
+from voice import router as voice_router
+
+app.include_router(voice_router)

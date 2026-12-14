@@ -18,3 +18,15 @@ notes_db/
 # Python cache
 __pycache__/
 *.pyc
+
+# Local agent tasks
+backend/tasks.txt
+
+# Temporary backup files
+*.backup
+*.before-*
+*.dashboard-backup
+*.day4-backup
+
+# Light theme backups
+*.light-backup
